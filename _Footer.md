@@ -1,0 +1,1 @@
+To support us or contribute to this project, please visit [this link](github.com/chen-yaoyu/think)
